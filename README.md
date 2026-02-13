@@ -28,7 +28,7 @@
 3. Go to `Settings` > `Pages`.
 4. Choose `gh-pages` branch as the source.
 5. Click `Save` to deploy your site.
-6. Access your game at `https://yourusername.github.io/stickman-game/`.
+6. Access your game at `https://brian-rod-uy.github.io/stickman-game/`.
 
 ## License
 This project is licensed under the MIT License.
